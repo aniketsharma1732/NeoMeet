@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./screenshots/logo.png" alt="NeoMeet Logo" width="200"/>
 
-# NeoMeet – Video Conferencing Application
+
+# SyncCall – Video Conferencing Application
 
 <p><em>Connect • Collaborate • Communicate</em></p>
 
@@ -12,9 +12,9 @@
 
 # Overview
 
-NeoMeet is a modern **real-time video conferencing application** that enables seamless communication through high-quality video calls, screen sharing, and instant messaging.
+SyncCall is a modern **real-time video conferencing application** that enables seamless communication through high-quality video calls, screen sharing, and instant messaging.
 
-Built using **React, Node.js, WebRTC, and Socket.io**, NeoMeet provides a simple interface for hosting and joining meetings with minimal setup.
+Built using **React, Node.js, WebRTC, and Socket.io**, SyncCall provides a simple interface for hosting and joining meetings with minimal setup.
 
 ---
 
@@ -312,7 +312,7 @@ web: node src/app.js
 Deploy
 
 ```
-heroku create neomeet-backend
+heroku create SyncCall-backend
 git push heroku main
 ```
 
